@@ -1,0 +1,374 @@
+body {
+  font-family: "Gulzar", serif;
+  height: 100vh;
+  width: 100vw;
+  font-size: 25px;
+  color: #444b1f;
+
+  background-size: cover;
+}
+
+/*------index------*/
+
+.pg1-line1 {
+  font-family: "Gulzar", serif;
+  display: block;
+  margin-left: 25px;
+  margin-right: auto;
+  margin-top: 3vh;
+  color: #444b1f;
+}
+
+.pg1-line2 {
+  font-family: "Gulzar", serif;
+  display: block;
+  margin-left: 125px;
+  margin-right: auto;
+  margin-top: 6vh;
+  color: #444b1f;
+}
+
+.cloudhead {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 14vh;
+  width: 500px;
+  height: auto;
+  transition: transform 0.5s ease-in-out;
+}
+
+.cloudhead:hover {
+  transform: rotate(720deg);
+}
+
+/*------PAGE 2 TEXT------*/
+
+.pg2-s1 {
+  position: absolute;
+  width: 387px;
+  height: 76px;
+  left: 87px;
+  top: 57px;
+
+  font-family: "Gulzar", serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 29px;
+
+  color: #ffffff;
+}
+
+.pg2-s2 {
+  position: absolute;
+  width: 387px;
+  height: 76px;
+  left: 178px;
+  top: 228px;
+
+  font-family: "Gulzar", serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 29px;
+
+  color: #ffffff;
+}
+
+.pg2-s3 {
+  position: absolute;
+  width: 517px;
+  height: 76px;
+  left: 407px;
+  top: 871px;
+
+  font-family: "Gulzar", serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 29px;
+
+  color: #ffffff;
+}
+
+.pg2-s4 {
+  position: absolute;
+  width: 387px;
+  height: 76px;
+  left: 1284px;
+  top: 654px;
+
+  font-family: "Gulzar", serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 29px;
+
+  color: #ffffff;
+}
+
+/*------PAGE 2 IMAGES------*/
+
+/* Hover code: https://glitch.com/edit/#!/css-hover-demo*/
+
+#hiddenMoon {
+  opacity: 0;
+  transition: 1s ease-in-out;
+}
+
+#moonghost {
+  z-index: 0;
+  position: absolute;
+  width: 469px;
+  height: 374px;
+  left: 263px;
+  top: 497px;
+  opacity: 0;
+  transition: 1s ease-in-out;
+}
+
+#mooncont:hover #moonghost {
+  opacity: 1;
+}
+
+#mooncont:hover #hiddenMoon {
+  opacity: 1;
+}
+
+.waterghost {
+  position: absolute;
+  width: 485px;
+  height: 483px;
+  left: 439px;
+  top: 133px;
+}
+
+#hiddenWater {
+  opacity: 0;
+  transition: 1s ease-in-out;
+}
+
+#waterghost {
+  z-index: 0;
+  position: absolute;
+  position: absolute;
+  width: 485px;
+  height: 483px;
+  left: 439px;
+  top: 133px;
+  opacity: 0;
+  transition: 1s ease-in-out;
+}
+
+#watercont:hover #waterghost {
+  opacity: 1;
+}
+
+#watercont:hover #hiddenWater {
+  opacity: 1;
+}
+
+#hiddenSwing {
+  opacity: 0;
+  transition: 1s ease-in-out;
+}
+
+#swingghost {
+  z-index: 0;
+  position: absolute;
+  width: 522px;
+  height: 358px;
+  left: 715px;
+  top: 513px;
+  opacity: 0;
+  transition: 1s ease-in-out;
+}
+
+#swingcont:hover #swingghost {
+  opacity: 1;
+}
+
+#swingcont:hover #hiddenSwing {
+  opacity: 1;
+}
+
+#hiddenCanyon {
+  opacity: 0;
+  transition: 1s ease-in-out;
+}
+
+#canyonghost {
+  z-index: 0;
+  position: absolute;
+  width: 684px;
+  height: 454px;
+  left: 794px;
+  top: 77px;
+  opacity: 0;
+  transition: 1s ease-in-out;
+}
+
+#canyoncont:hover #canyonghost {
+  opacity: 1;
+}
+
+#canyoncont:hover #hiddenCanyon {
+  opacity: 1;
+}
+
+/*------PAGE 3 TEXT------*/
+
+.pg3-s1 {
+  position: absolute;
+  width: 387px;
+  height: 76px;
+  left: 81px;
+  top: 55px;
+
+  font-family: "Gulzar", serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 25px;
+  line-height: 29px;
+
+  color: #6183c5;
+}
+
+.pg3-s2 {
+  position: absolute;
+  width: 387px;
+  height: 76px;
+  left: 1352px;
+  top: 823px;
+
+  font-family: "Gulzar", serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 25px;
+  line-height: 29px;
+
+  color: #6183c5;
+}
+
+/*------PAGE 4 TEXT-----*/
+
+.p4-s1 {
+  position: absolute;
+width: 848px;
+height: 76px;
+left: 477px;
+top: 333px;
+
+  font-family: "Gulzar", serif;
+  font-style: normal;
+  font-weight: 300;
+  font-size: 40px;
+  line-height: 50px;
+  text-align: center;
+
+  color: cornflowerblue;
+}
+
+
+/*------PAGE 4 IMAGES-----*/
+
+#tape {
+  
+  transform: rotate(18deg);
+}
+
+
+
+
+
+
+
+/*------PAGE 5 TEXT-----*/
+
+.pg5-s1 {
+  margin: auto;
+  /*   position: absolute;
+  width: 848px;
+  height: 76px;
+  left: 427px;
+  top: 443px; */
+  font-family: "Gulzar", serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 30px;
+  line-height: 29px;
+  text-align: center;
+
+  color: white;
+}
+
+.pg5-s2 {
+  /*   width: 387px;
+  height: 76px;
+  left: 645px;
+  top: 608px; */
+  font-family: "Gulzar", serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 30px;
+  line-height: 29px;
+  text-align: center;
+
+  color: white;
+}
+
+summary {
+  outline: none;
+}
+
+details > summary {
+  list-style: none;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+
+.center {
+  width: 848px;
+  height: 200px;
+
+  margin: auto;
+
+  display: block;
+}
+/*------background for different pages------*/
+
+.bg-1 {
+  background-image: url("https://cdn.glitch.global/1cf0c507-8c4e-4e99-b01a-1fee65167040/big%20sur.png?v=1677545223988");
+}
+
+.bg-2 {
+  background-image: url("https://cdn.glitch.global/1cf0c507-8c4e-4e99-b01a-1fee65167040/cardboard%202.png?v=1678067030830");
+}
+
+.bg-3 {
+  background-image: url("https://cdn.glitch.global/1cf0c507-8c4e-4e99-b01a-1fee65167040/Beige%20Paper%20Texture%20.png?v=1678205738579");
+}
+
+.bg-4 {
+  background-image: url("https://cdn.glitch.global/1cf0c507-8c4e-4e99-b01a-1fee65167040/normalppl.gif?v=1678243374447");
+}
+
+.bg-5 {
+  background-image: url("https://cdn.glitch.global/1cf0c507-8c4e-4e99-b01a-1fee65167040/little%20women.gif?v=1678254430214");
+  display:flex;
+  align-items: center;
+}
+
+.scrapbook{
+  left: 0;
+  top: 0;
+  background-image: url("https://cdn.glitch.global/1cf0c507-8c4e-4e99-b01a-1fee65167040/floral.png?v=1679448021782");
+  position: fixed;
+  z-index: -1;
+  background-size: cover;
+  width: 100vw;
+  height: 100vh;
+  
+}
